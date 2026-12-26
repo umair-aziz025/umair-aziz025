@@ -102,4 +102,4 @@ My final-year project combined a trained YOLOv8l PPE detector, worker tracking, 
 
 ## Contribution activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg"><img src="./assets/contributions/activity-light.svg" width="100%" alt="GitHub contribution activity snapshot, updated 24 December 2026, with a green light sweeping across the calendar."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/activity-dark.svg"><img src="./assets/contributions/activity-light.svg" width="100%" alt="GitHub contribution activity snapshot with a green light sweeping across the calendar."></picture>
